@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="Project/Sources/Forms/HDI2/form.4DForm" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="HDI2_GroupServer" resname="HDI2_GroupServer">
+				<source>SMTP server</source>
+				<target>SMTP server</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelHost" resname="HDI2_LabelHost">
+				<source>Host:</source>
+				<target>Host:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_PlaceholderHost" resname="HDI2_PlaceholderHost">
+				<source>smtp.example.com</source>
+				<target>smtp.example.com</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelPort" resname="HDI2_LabelPort">
+				<source>Port:</source>
+				<target>Port:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelUser" resname="HDI2_LabelUser">
+				<source>User:</source>
+				<target>User:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelPassword" resname="HDI2_LabelPassword">
+				<source>Password:</source>
+				<target>Password:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_CheckUnsecure" resname="HDI2_CheckUnsecure">
+				<source>Allow unencrypted connection</source>
+				<target>Allow unencrypted connection</target>
+			</trans-unit>
+			<trans-unit id="HDI2_GroupMessage" resname="HDI2_GroupMessage">
+				<source>Message</source>
+				<target>Message</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelFrom" resname="HDI2_LabelFrom">
+				<source>From:</source>
+				<target>From:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelTo" resname="HDI2_LabelTo">
+				<source>To:</source>
+				<target>To:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_PlaceholderTo" resname="HDI2_PlaceholderTo">
+				<source>recipient@example.com</source>
+				<target>recipient@example.com</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelSubject" resname="HDI2_LabelSubject">
+				<source>Subject:</source>
+				<target>Subject:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelBody" resname="HDI2_LabelBody">
+				<source>Body:</source>
+				<target>Body:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_GroupSign" resname="HDI2_GroupSign">
+				<source>S/MIME signature</source>
+				<target>S/MIME signature</target>
+			</trans-unit>
+			<trans-unit id="HDI2_CheckSign" resname="HDI2_CheckSign">
+				<source>Sign this email (S/MIME)</source>
+				<target>Sign this email (S/MIME)</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelCert" resname="HDI2_LabelCert">
+				<source>Certificate (.p12):</source>
+				<target>Certificate (.p12):</target>
+			</trans-unit>
+			<trans-unit id="HDI2_BtnBrowse" resname="HDI2_BtnBrowse">
+				<source>Browse…</source>
+				<target>Browse…</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelCertPassword" resname="HDI2_LabelCertPassword">
+				<source>Certificate password:</source>
+				<target>Certificate password:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelCertName" resname="HDI2_LabelCertName">
+				<source>or keychain name:</source>
+				<target>or keychain name:</target>
+			</trans-unit>
+			<trans-unit id="HDI2_PlaceholderCertName" resname="HDI2_PlaceholderCertName">
+				<source>(macOS keychain)</source>
+				<target>(macOS keychain)</target>
+			</trans-unit>
+			<trans-unit id="HDI2_LabelResult" resname="HDI2_LabelResult">
+				<source>Result</source>
+				<target>Result</target>
+			</trans-unit>
+			<trans-unit id="HDI2_BtnCheck" resname="HDI2_BtnCheck">
+				<source>Check connection</source>
+				<target>Check connection</target>
+			</trans-unit>
+			<trans-unit id="HDI2_BtnCode" resname="HDI2_BtnCode">
+				<source>Show code</source>
+				<target>Show code</target>
+			</trans-unit>
+			<trans-unit id="HDI2_BtnSend" resname="HDI2_BtnSend">
+				<source>Send</source>
+				<target>Send</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

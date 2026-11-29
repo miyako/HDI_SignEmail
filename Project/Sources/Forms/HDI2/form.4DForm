@@ -1,0 +1,379 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"destination": "detailScreen",
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"width": 780,
+	"height": 610,
+	"menuBar": "Main Bar",
+	"events": [
+		"onLoad"
+	],
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"grpServer": {
+					"type": "groupBox",
+					"text": ":xliff:HDI2_GroupServer",
+					"top": 14,
+					"left": 16,
+					"width": 372,
+					"height": 200
+				},
+				"lblHost": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelHost",
+					"top": 46,
+					"left": 28,
+					"width": 82,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpHost": {
+					"type": "input",
+					"dataSource": "Form.host",
+					"dataSourceTypeHint": "text",
+					"top": 44,
+					"left": 128,
+					"width": 244,
+					"height": 20,
+					"placeholder": ":xliff:HDI2_PlaceholderHost"
+				},
+				"lblPort": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelPort",
+					"top": 74,
+					"left": 28,
+					"width": 82,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpPort": {
+					"type": "input",
+					"dataSource": "Form.port",
+					"dataSourceTypeHint": "text",
+					"top": 72,
+					"left": 128,
+					"width": 80,
+					"height": 20
+				},
+				"lblUser": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelUser",
+					"top": 102,
+					"left": 28,
+					"width": 82,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpUser": {
+					"type": "input",
+					"dataSource": "Form.user",
+					"dataSourceTypeHint": "text",
+					"top": 100,
+					"left": 128,
+					"width": 244,
+					"height": 20
+				},
+				"lblPass": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelPassword",
+					"top": 130,
+					"left": 28,
+					"width": 82,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpPass": {
+					"type": "input",
+					"dataSource": "Form.password",
+					"dataSourceTypeHint": "text",
+					"top": 128,
+					"left": 128,
+					"width": 244,
+					"height": 20,
+					"fontFamily": "%password",
+					"fontSize": 13
+				},
+				"chkUnsecure": {
+					"type": "checkbox",
+					"text": ":xliff:HDI2_CheckUnsecure",
+					"top": 158,
+					"left": 128,
+					"width": 250,
+					"height": 18,
+					"dataSource": "Form.acceptUnsecure",
+					"dataSourceTypeHint": "boolean"
+				},
+				"grpMessage": {
+					"type": "groupBox",
+					"text": ":xliff:HDI2_GroupMessage",
+					"top": 14,
+					"left": 404,
+					"width": 360,
+					"height": 200
+				},
+				"lblFrom": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelFrom",
+					"top": 46,
+					"left": 416,
+					"width": 48,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpFrom": {
+					"type": "input",
+					"dataSource": "Form.from",
+					"dataSourceTypeHint": "text",
+					"top": 44,
+					"left": 484,
+					"width": 266,
+					"height": 20
+				},
+				"lblTo": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelTo",
+					"top": 74,
+					"left": 416,
+					"width": 48,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpTo": {
+					"type": "input",
+					"dataSource": "Form.to",
+					"dataSourceTypeHint": "text",
+					"top": 72,
+					"left": 484,
+					"width": 266,
+					"height": 20,
+					"placeholder": ":xliff:HDI2_PlaceholderTo"
+				},
+				"lblSubject": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelSubject",
+					"top": 102,
+					"left": 416,
+					"width": 48,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpSubject": {
+					"type": "input",
+					"dataSource": "Form.subject",
+					"dataSourceTypeHint": "text",
+					"top": 100,
+					"left": 484,
+					"width": 266,
+					"height": 20
+				},
+				"lblBody": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelBody",
+					"top": 130,
+					"left": 416,
+					"width": 48,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpBody": {
+					"type": "input",
+					"dataSource": "Form.body",
+					"dataSourceTypeHint": "text",
+					"top": 128,
+					"left": 484,
+					"width": 266,
+					"height": 72,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"grpSign": {
+					"type": "groupBox",
+					"text": ":xliff:HDI2_GroupSign",
+					"top": 230,
+					"left": 16,
+					"width": 748,
+					"height": 158
+				},
+				"chkSign": {
+					"type": "checkbox",
+					"text": ":xliff:HDI2_CheckSign",
+					"top": 250,
+					"left": 32,
+					"width": 240,
+					"height": 18,
+					"dataSource": "Form.sign",
+					"dataSourceTypeHint": "boolean"
+				},
+				"lblCert": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelCert",
+					"top": 284,
+					"left": 28,
+					"width": 112,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpCertPath": {
+					"type": "input",
+					"dataSource": "Form.certPath",
+					"dataSourceTypeHint": "text",
+					"top": 282,
+					"left": 158,
+					"width": 426,
+					"height": 20
+				},
+				"btnBrowse": {
+					"type": "button",
+					"text": ":xliff:HDI2_BtnBrowse",
+					"top": 280,
+					"left": 602,
+					"width": 90,
+					"height": 22,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnBrowse.4dm"
+				},
+				"lblCertPass": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelCertPassword",
+					"top": 314,
+					"left": 28,
+					"width": 112,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpCertPass": {
+					"type": "input",
+					"dataSource": "Form.certPassword",
+					"dataSourceTypeHint": "text",
+					"top": 312,
+					"left": 158,
+					"width": 180,
+					"height": 20,
+					"fontFamily": "%password",
+					"fontSize": 13
+				},
+				"lblCertName": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelCertName",
+					"top": 314,
+					"left": 366,
+					"width": 110,
+					"height": 16,
+					"stroke": "automatic",
+					"textAlign": "right"
+				},
+				"inpCertName": {
+					"type": "input",
+					"dataSource": "Form.certName",
+					"dataSourceTypeHint": "text",
+					"top": 312,
+					"left": 494,
+					"width": 190,
+					"height": 20,
+					"placeholder": ":xliff:HDI2_PlaceholderCertName"
+				},
+				"inpCertStatus": {
+					"type": "input",
+					"dataSource": "Form.certStatus",
+					"dataSourceTypeHint": "text",
+					"top": 342,
+					"left": 158,
+					"width": 520,
+					"height": 30,
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"class": "hdi-muted"
+				},
+				"lblResult": {
+					"type": "text",
+					"text": ":xliff:HDI2_LabelResult",
+					"top": 402,
+					"left": 24,
+					"width": 100,
+					"height": 18,
+					"stroke": "automatic",
+					"fontWeight": "bold"
+				},
+				"inpResult": {
+					"type": "input",
+					"dataSource": "Form.result",
+					"dataSourceTypeHint": "text",
+					"top": 424,
+					"left": 24,
+					"width": 732,
+					"height": 120,
+					"enterable": false,
+					"focusable": true,
+					"hideFocusRing": true,
+					"multiline": "yes",
+					"wordwrap": "normal",
+					"fontFamily": "Menlo",
+					"fontSize": 12,
+					"class": "res-mono"
+				},
+				"btnCheck": {
+					"type": "button",
+					"text": ":xliff:HDI2_BtnCheck",
+					"top": 560,
+					"left": 400,
+					"width": 150,
+					"class": "default",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnCheck.4dm"
+				},
+				"btnCode": {
+					"type": "button",
+					"text": ":xliff:HDI2_BtnCode",
+					"top": 560,
+					"left": 560,
+					"width": 90,
+					"class": "default",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnCode.4dm"
+				},
+				"btnSend": {
+					"type": "button",
+					"text": ":xliff:HDI2_BtnSend",
+					"top": 560,
+					"left": 660,
+					"width": 104,
+					"class": "default",
+					"defaultButton": true,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSend.4dm"
+				}
+			}
+		}
+	]
+}

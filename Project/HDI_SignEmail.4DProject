@@ -1,0 +1,5 @@
+{
+	"$comment": "HDI_SignEmail - SMTPTransporter S/MIME signing (4D 21 R5)",
+	"compatibilityVersion": 2150,
+	"tokenizedText": false
+}

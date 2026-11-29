@@ -3,6 +3,10 @@
 
 # HDI_SignEmail
 
+![banner](Resources/Images/banner.png)
+
+*Banner image from the [4D blog post](https://blog.4d.com/smtptransporter-signing-emails-with-s-mime/).*
+
 [日本語](#日本語) | [English](#english)
 
 ---
